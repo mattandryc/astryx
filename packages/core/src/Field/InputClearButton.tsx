@@ -18,6 +18,11 @@ const styles = stylex.create({
   button: {
     height: '20px',
     flexShrink: 0,
+    '::after': {
+      content: '""',
+      position: 'absolute',
+      inset: '-4px',
+    },
   },
 });
 
